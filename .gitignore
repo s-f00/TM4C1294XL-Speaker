@@ -1,0 +1,8 @@
+Debug/
+
+*.obj
+*.o
+*.out
+*.map
+
+.launches/
